@@ -5,7 +5,7 @@ set -euo pipefail
 DIR="$(cd "$(dirname "$0")" && pwd)"
 
 case "${1:-teal}" in
-  teal)    SRC="$DIR/theme.bte" ;;
+  teal)    SRC="$DIR/cold-teal.bte" ;;
   magenta) SRC="$DIR/magenta.bte" ;;
   stock)   SRC="$DIR/backup/theme.bte.STOCK-default-full" ;;
   *) echo "usage: $0 [teal|magenta|stock]"; exit 1 ;;
