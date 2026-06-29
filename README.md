@@ -5,12 +5,12 @@ A de-oranged, cold theme for **Bitwig Studio** (built and verified on 6.0.6), ma
 
 ![Cold Teal — arrange](screenshots/cold-teal.png)
 
+![Cold Teal — automation](screenshots/cold-teal-automation.png)
+
 <p>
   <img src="screenshots/cold-teal-mixer.png" alt="Cold Teal — mixer" width="49%"/>
   <img src="screenshots/cold-teal-launcher.png" alt="Cold Teal — clip launcher" width="49%"/>
 </p>
-
-![Cold Teal — automation](screenshots/cold-teal-automation.png)
 
 ## The idea
 
