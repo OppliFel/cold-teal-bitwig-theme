@@ -10,6 +10,8 @@ A de-oranged, cold theme for **Bitwig Studio** (built and verified on 6.0.6), ma
   <img src="screenshots/cold-teal-launcher.png" alt="Cold Teal — clip launcher" width="49%"/>
 </p>
 
+![Cold Teal — automation](screenshots/cold-teal-automation.png)
+
 ## The idea
 
 A cold, dark take on Bitwig — the orange is gone and the whole UI is pulled to one
