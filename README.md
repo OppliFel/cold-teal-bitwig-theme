@@ -1,6 +1,6 @@
-# Bitwig Cold Teal (+ Magenta) themes
+# Cold Teal — a Bitwig Studio theme
 
-Custom de-oranged themes for **Bitwig Studio 6.0.6** (macOS), built on top of
+A de-oranged, cold theme for **Bitwig Studio** (built and verified on 6.0.6), made with
 [Berikai/bitwig-theme-editor](https://github.com/Berikai/bitwig-theme-editor).
 
 ![Cold Teal — arrange](screenshots/cold-teal.png)
@@ -10,46 +10,33 @@ Custom de-oranged themes for **Bitwig Studio 6.0.6** (macOS), built on top of
   <img src="screenshots/cold-teal-launcher.png" alt="Cold Teal — clip launcher" width="49%"/>
 </p>
 
-## Themes
+## The idea
 
-- **Cold Teal** (`cold-teal.bte`) — daily driver. Two-accent scheme:
-  - `Accent (default)` = teal `#1bafc0` → all interactive UI (buttons, knobs, toggles, progress)
-  - `Accent (hitech)` = brushed gold `#cf9834` → the "control-center" readout (transport tempo / time / signature)
-  - slightly cooled neutral grey ramp; **meters, record-red, the track/clip color palette, and the white channel-selection frame are all left STOCK on purpose** (they carry meaning — recoloring them costs readability).
-- **Magenta** (`magenta.bte`) — bolder "sometimes" skin: magenta UI + cool-blue control center. More fatiguing for all-day use and collides more with purple/pink content, so it's a mood skin, not the default.
+A **two-accent** scheme on subtly cooled neutral greys:
 
-## Design principles
+- **Teal `#1bafc0`** — every interactive control (buttons, knobs, toggles, progress).
+- **Champagne `#ebdcbe`** — the "control center": the transport tempo / time / signature readout
+  (and the playhead). A complementary readout color, distinct from the interactive teal.
 
-1. One disciplined accent for "what's interactive," a complementary second accent for "readouts/positions."
-2. Never recolor semantic colors (meters green/yellow/red, record red, modulation cyan/green).
-3. Never touch the user content palette (track/clip colors, mapping indications).
-4. Cool the neutrals subtly so the accent feels integrated, not stuck on.
+Semantic colors are kept **stock on purpose** — meters (green/yellow/red), record red,
+modulation cyan, and the whole track/clip color palette carry meaning, so recoloring them would
+cost readability rather than add to it. The greys are shifted subtly cold so the teal reads as
+integrated rather than stuck on.
 
-## Apply
+## Install
 
-```sh
-./apply-theme.sh teal      # Cold Teal
-./apply-theme.sh magenta   # Magenta
-./apply-theme.sh stock     # back to factory colors
-```
+The theme ships in the current **`.bte`** format, with a legacy **`.json`** included too for older
+editor versions (JSON import still works, with a deprecation notice).
 
-Then in Bitwig click the **Dashboard** button to re-render (restart if the watcher gets stuck).
-
-### Gotcha
-`~/.bitwig-theme-editor/bte_config.txt` has `global_theme=true`, so Bitwig reads the **global**
-`~/.bitwig-theme-editor/theme.bte` — NOT the per-version `versions/6.0.6/theme.bte`.
-The script writes both to avoid surprises.
-
-## Pool entries (GUI Theme Browser)
-
-`cold-teal.json` / `magenta.json` are installed to `~/.bitwig-theme-editor/themes/` so they show up
-in the editor's Theme Browser. These use the editor's semantic JSON schema (a best-effort mirror of
-the `.bte` source); the **`.bte` files are the source of truth** — if a pool entry ever looks off when
-selected, re-apply with `apply-theme.sh`.
+- **From the editor (easiest):** once it's listed in
+  [awesome-bitwig-themes](https://github.com/Berikai/awesome-bitwig-themes), select **Cold Teal**
+  in the Bitwig Theme Editor and apply.
+- **Manual (current):** with [bitwig-theme-editor](https://github.com/Berikai/bitwig-theme-editor)
+  installed (it patches `bitwig.jar` once, then watches a `theme.bte`), use
+  [`cold-teal.bte`](cold-teal.bte) as your `theme.bte`, then click Bitwig's Dashboard to re-render.
+- **Legacy:** older editors can import [`cold-teal.json`](cold-teal.json).
 
 ## Notes
 
-- `.bte` format = `Token name: #rrggbb[aa]`, overrides only; full token list is the auto-generated
-  `~/.bitwig-theme-editor/versions/6.0.6/default.bte`.
-- Patching is unofficial and a **Bitwig update overwrites the patched jar** — re-run the editor's
-  patch after updating. Pristine jar + checksum are in `backup/` (gitignored).
+- A Bitwig update overwrites the patched jar — re-run the editor's patch after updating.
+- License: [MIT](LICENSE).

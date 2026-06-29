@@ -1,7 +1,7 @@
 {
   "window": {
     "Accent (default)": "#1bafc0",
-    "Accent (hitech)": "#cf9834",
+    "Accent (hitech)": "#ebdcbe",
     "Implicit On (subtle)": "#178592",
     "Number field bar background": "#1897a6",
     "Knob Value Color": "#1cabbc",
@@ -67,7 +67,7 @@
     "Unselected Filled Automation Type Icon": "#8e969e",
     "Unselected Empty Automation Type Icon": "#8e969e",
     "On": "#1bafc0",
-    "Hitech on": "#cf9834"
+    "Hitech on": "#ebdcbe"
   },
   "arranger": {
     "Audio Event Background": "#2a2e32",
@@ -76,9 +76,11 @@
     "Timeline Cue Marker": "#4d5359",
     "Timeline Header Tooltip Background": "#42484ec8",
     "Timeline Header Cue Marker": "#4d545b",
-    "Clip Expression Background Color": "#2d3135",
     "Loop Region Fill": "#464c52",
     "Loop Region Stroke": "#9199a1",
     "Loop Region Selected Fill": "#464c52"
+  },
+  "advanced": {
+    "Timeline Playhead": "#ffffff"
   }
 }

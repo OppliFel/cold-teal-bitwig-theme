@@ -11,10 +11,14 @@ Gradient: true
 // ===== Accent — cold teal "hitech", deepened (one hue, less neon) =====
 Accent (default): #1bafc0
 // Bitwig's SECOND accent = the control-center readout (transport tempo/time/sig).
-// LOCKED: deepened amber/gold — brushed-brass instrument readout against the teal field.
-// Tried: periwinkle #9b8cf5, bright amber #e6a93a, coral #ff7a66, magenta #e85ac0.
+// NOTE: in 6.0.6 this token is ALSO the arranger playhead (no separate playhead token),
+// so playhead + readout share it. Champagne = clean light playhead + warm-tinted readout.
+// Tried: gold #cf9834, periwinkle #9b8cf5, amber #e6a93a, coral #ff7a66, magenta #e85ac0, white #ffffff.
 // (Magenta #e85ac0 reserved for a future teal+magenta skin.)
-Accent (hitech): #cf9834
+Accent (hitech): #ebdcbe
+// Forward-compat: no-op on 6.0.6 (playhead shares hitech here), but on a newer Bitwig that
+// supports this token, the playhead auto-splits to pure white while the readout keeps champagne.
+Timeline Playhead: #ffffff
 Implicit On (subtle): #178592
 Number field bar background: #1897a6
 Knob Value Color: #1cabbc
@@ -97,7 +101,6 @@ Timeline Tooltip Text: #272a2d
 Timeline Cue Marker: #4d5359
 Timeline Header Tooltip Background: #42484ec8
 Timeline Header Cue Marker: #4d545b
-Clip Expression Background Color: #2d3135
 Missing file text: #525960
 Unselected Filled Automation Type Icon: #8e969e
 Unselected Empty Automation Type Icon: #8e969e

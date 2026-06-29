@@ -2,3 +2,6 @@
 *.jar
 # Local safety backups + Bitwig's own assets (don't publish — their copyright)
 backup/
+# Local-only conveniences / sibling skin — not part of the published Cold Teal theme
+apply-theme.sh
+magenta.bte
