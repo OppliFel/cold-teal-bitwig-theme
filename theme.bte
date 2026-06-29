@@ -1,0 +1,106 @@
+// Bitwig Studio 6.0.6 — "Cold Teal" theme
+// Canonical source of truth. Copied to BOTH:
+//   ~/.bitwig-theme-editor/theme.bte               (global — active when global_theme=true)
+//   ~/.bitwig-theme-editor/versions/6.0.6/theme.bte (per-version)
+// Overrides only — any token not listed inherits default.bte.
+// Re-render: click Bitwig's Dashboard button (restart only if the watcher gets stuck).
+// Designed with Claude Code. v2 (deepened accent + calmer transport + stronger selection).
+
+Gradient: true
+
+// ===== Accent — cold teal "hitech", deepened (one hue, less neon) =====
+Accent (default): #1bafc0
+// Bitwig's SECOND accent = the control-center readout (transport tempo/time/sig).
+// LOCKED: deepened amber/gold — brushed-brass instrument readout against the teal field.
+// Tried: periwinkle #9b8cf5, bright amber #e6a93a, coral #ff7a66, magenta #e85ac0.
+// (Magenta #e85ac0 reserved for a future teal+magenta skin.)
+Accent (hitech): #cf9834
+Implicit On (subtle): #178592
+Number field bar background: #1897a6
+Knob Value Color: #1cabbc
+Beat Marker Color: #1bafc0
+Progress bar: #1bafc0
+User input text: #149dab
+
+// ===== Transport / inherited readout — muted TEAL-family (same hue as accent, calm) =====
+// So the readout reads as a sibling of the accent, not a different blue.
+Inherited: #9fc0c4
+
+// ===== Cool neutral grey ramp (blue lifted ~3–15 over red; subtle) =====
+Window background: #0e0f11
+Grey 0: #0e0f11
+Grey 1: #181a1d
+Grey 2: #24272b
+Grey 3: #2f3338
+Grey 4: #3a3f45
+Grey 5: #464c53
+Grey 6: #565d65
+Panel Stroke (focused): #5f6770
+
+// ===== Major surfaces (cooled to match the ramp) =====
+Display Background: #1a1d21
+The Grid (background): #0c0d0f
+The Grid (stroke): #16191c
+Menu background: #3a4046
+Menu stroke: #232629
+Tooltip Background: #3a4046
+Device Header: #3a4046
+Device Header (selected): #5f666e
+// NOTE: sample Start/End markers left STOCK YELLOW (#d8d900) — tried gold, Felix preferred yellow.
+
+// ===== Selection highlight — stronger teal cast on focused elements =====
+Selected Dashboard Tree: #244850
+Dark tree background (selected): #2a7e92
+Dark tree background (standby selected): #284049
+// NOTE: selected channel frame left STOCK WHITE on purpose (White Selection #ffffff) —
+// tried teal #2ec6d8, Felix preferred the white frame.
+
+// ===== Uniform cool temperature — match the stray neutral greys to the ramp =====
+// (lightness-proportional blue lift, capped; alpha preserved; auto-generated)
+Popup insert: #6c747c
+Brighter: #626a72
+Button stroke: #25282b
+Button background: #6e767e80
+OK Button background: #707880
+Pressed button background: #4a505680
+Checkbox background: #5a626a80
+Button in tree background: #4a5056
+View button background: #2a2e3200
+Pressed view button background: #33373b
+Inverted Selected Borderless Button background: #6e767e
+Menu description text: #848c94
+Menu separator: #848c94
+Scrollbar: #707880
+Scrollbar background: #2a2e3200
+Modern Scrollbar Handle (active): #707880
+Modern Scrollbar Handle (inactive): #7a828a64
+Modern Scrollbar Background (active): #70788034
+Subtle Dark Text: #3f4449
+Dark Panel Sub-frame Stroke: #34383c
+Dark Panel Sub-frame Fill: #3e4348
+Knob Body Lighter: #8e969e
+Led Off: #4d545b
+List Separator: #949ca4
+Meter Muted: #8f979f
+Normal Toggle Icon: #969ea6
+Pressed Toggle Icon: #7d858d
+Hitcount background: #7981897f
+Popup overlay background color: #2a2e32dc
+Dark tree separator: #4f565d
+Launcher Mapping Indication: #646c74
+Audio Event Background: #2a2e32
+Abstract Button Stroke: #575e65
+Abstract Button Selected Background: #3c4146
+Abstract Button Pressed Background: #2d3135
+Timeline edit tool chooser background: #2e3236
+Timeline Tooltip Text: #272a2d
+Timeline Cue Marker: #4d5359
+Timeline Header Tooltip Background: #42484ec8
+Timeline Header Cue Marker: #4d545b
+Clip Expression Background Color: #2d3135
+Missing file text: #525960
+Unselected Filled Automation Type Icon: #8e969e
+Unselected Empty Automation Type Icon: #8e969e
+Loop Region Fill: #464c52
+Loop Region Stroke: #9199a1
+Loop Region Selected Fill: #464c52

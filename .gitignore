@@ -1,0 +1,4 @@
+# Large binaries — not theme source, recoverable elsewhere
+*.jar
+# Local safety backups + Bitwig's own assets (don't publish — their copyright)
+backup/
