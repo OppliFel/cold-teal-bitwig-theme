@@ -12,16 +12,18 @@ A de-oranged, cold theme for **Bitwig Studio** (built and verified on 6.0.6), ma
 
 ## The idea
 
-A **two-accent** scheme on subtly cooled neutral greys:
+A cold, dark take on Bitwig — the orange is gone and the whole UI is pulled to one
+cool temperature.
 
-- **Teal `#1bafc0`** — every interactive control (buttons, knobs, toggles, progress).
-- **Champagne `#ebdcbe`** — the "control center": the transport tempo / time / signature readout
-  (and the playhead). A complementary readout color, distinct from the interactive teal.
-
-Semantic colors are kept **stock on purpose** — meters (green/yellow/red), record red,
-modulation cyan, and the whole track/clip color palette carry meaning, so recoloring them would
-cost readability rather than add to it. The greys are shifted subtly cold so the teal reads as
-integrated rather than stuck on.
+- **Foundation:** the neutral greys are subtly blue-shifted from top to bottom —
+  backgrounds, panels, scrollbars and strokes all share the same cold cast, so nothing
+  reads as plain grey with a color bolted on.
+- **Teal `#1bafc0`:** the single accent for everything interactive — buttons, knobs,
+  toggles, selections, progress.
+- **Champagne `#ebdcbe`:** a calm second accent for the "control center" — the transport
+  readout and the playhead — distinct from the teal without shouting.
+- **Left alone on purpose:** meters (green/yellow/red), record red, modulation cyan, and
+  your track/clip colors. They carry meaning; recoloring them would only hurt readability.
 
 ## Install
 
