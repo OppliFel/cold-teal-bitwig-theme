@@ -43,18 +43,21 @@ wants maximum separation.
 
 ## Install
 
-Themes ship in the current **`.bte`** format, with a legacy **`.json`** for older editor
-versions (JSON import still works, with a deprecation notice).
+You need [Berikai/bitwig-theme-editor](https://github.com/Berikai/bitwig-theme-editor) — it
+patches `bitwig.jar` once, then applies themes.
 
-- **From the editor (easiest):** once listed in
-  [awesome-bitwig-themes](https://github.com/Berikai/awesome-bitwig-themes), pick the theme in
-  the Bitwig Theme Editor and apply.
-- **Manual (current):** with [bitwig-theme-editor](https://github.com/Berikai/bitwig-theme-editor)
-  installed (it patches `bitwig.jar` once, then watches a `theme.bte`), use the `.bte` you want as
-  your `theme.bte`, then click Bitwig's Dashboard to re-render —
-  [`cold-teal.bte`](cold-teal.bte) · [`cold-teal-hc.bte`](cold-teal-hc.bte).
-- **Legacy:** older editors can import [`cold-teal.json`](cold-teal.json) /
-  [`cold-teal-hc.json`](cold-teal-hc.json).
+1. Open the Bitwig Theme Editor.
+2. **Import** the theme file you want — [`cold-teal.bte`](cold-teal.bte) or
+   [`cold-teal-hc.bte`](cold-teal-hc.bte).
+3. Switch to Bitwig and click the **Dashboard** button to re-render.
+
+The **`.bte`** is the current format. A legacy **`.json`** is included too
+([`cold-teal.json`](cold-teal.json) / [`cold-teal-hc.json`](cold-teal-hc.json)) — it imports the
+same way on older editors, just with a deprecation notice.
+
+Once these are merged into
+[awesome-bitwig-themes](https://github.com/Berikai/awesome-bitwig-themes), you'll also be able to
+pick them straight from the editor's theme browser.
 
 ## Notes
 
